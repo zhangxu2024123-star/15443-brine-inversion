@@ -1,0 +1,3524 @@
+{
+  "source": "Game.step input simulation at 60Hz, not human play",
+  "summary": [
+    {
+      "delay": 4,
+      "n": 12,
+      "win": 12,
+      "minDamage": 0,
+      "maxDamage": 0,
+      "minCrystals": 98,
+      "maxCrystals": 98
+    },
+    {
+      "delay": 8,
+      "n": 12,
+      "win": 12,
+      "minDamage": 0,
+      "maxDamage": 1,
+      "minCrystals": 97,
+      "maxCrystals": 98
+    },
+    {
+      "delay": 12,
+      "n": 12,
+      "win": 12,
+      "minDamage": 3,
+      "maxDamage": 16,
+      "minCrystals": 89,
+      "maxCrystals": 96
+    },
+    {
+      "delay": 16,
+      "n": 12,
+      "win": 11,
+      "minDamage": 7,
+      "maxDamage": 24,
+      "minCrystals": 13,
+      "maxCrystals": 90
+    }
+  ],
+  "runs": [
+    {
+      "policy": "mixed",
+      "seed": 0,
+      "delay": 0,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "hull",
+      "seed": 0,
+      "delay": 0,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 14,
+      "cap": 14,
+      "deaths": 0,
+      "score": 29950,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 10,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 12650
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 12,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 19650
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 14,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 29950
+        }
+      ]
+    },
+    {
+      "policy": "crystal",
+      "seed": 0,
+      "delay": 0,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 6,
+      "cap": 6,
+      "deaths": 0,
+      "score": 55650,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 6,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 8250
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 6,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 17350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 6,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 30950
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 6,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 55650
+        }
+      ]
+    },
+    {
+      "policy": "run",
+      "seed": 0,
+      "delay": 0,
+      "phase": "lose",
+      "stage": 1,
+      "ticks": 822,
+      "hp": 0,
+      "cap": 6,
+      "deaths": 6,
+      "score": 0,
+      "crystals": 0,
+      "flips": 0,
+      "jumps": 0,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "lose",
+          "end": 4567,
+          "ticks": 822,
+          "hp": 0,
+          "crystals": 0,
+          "beacons": 0,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "policy": "noBrake",
+      "seed": 0,
+      "delay": 0,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 23060,
+      "hp": 4,
+      "cap": 10,
+      "deaths": 11,
+      "score": 39110,
+      "crystals": 98,
+      "flips": 86,
+      "jumps": 50,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3231,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 11636,
+          "hp": 4,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 39110
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261227,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261228,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261229,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261230,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261231,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261232,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261233,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261234,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261235,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261236,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261237,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261238,
+      "delay": 4,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261227,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18522,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 1,
+      "score": 40150,
+      "crystals": 97,
+      "flips": 65,
+      "jumps": 40,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 14050
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4603,
+          "hp": 9,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23010
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40150
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261228,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 40750,
+      "crystals": 97,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 14050
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23250
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40750
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261229,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18387,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 1,
+      "score": 40200,
+      "crystals": 97,
+      "flips": 63,
+      "jumps": 39,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 14050
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4468,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 22700
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40200
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261230,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18522,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 1,
+      "score": 40450,
+      "crystals": 98,
+      "flips": 65,
+      "jumps": 40,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4603,
+          "hp": 9,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23310
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40450
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261231,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261232,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261233,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18522,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 1,
+      "score": 40250,
+      "crystals": 97,
+      "flips": 65,
+      "jumps": 40,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6750
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14150
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4603,
+          "hp": 9,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23110
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40250
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261234,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 40850,
+      "crystals": 97,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6750
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14150
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23350
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40850
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261235,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261236,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18522,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 1,
+      "score": 40450,
+      "crystals": 98,
+      "flips": 65,
+      "jumps": 40,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4603,
+          "hp": 9,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23310
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40450
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261237,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18082,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 0,
+      "score": 41050,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 38,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23550
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 41050
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261238,
+      "delay": 8,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 18387,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 1,
+      "score": 40500,
+      "crystals": 98,
+      "flips": 63,
+      "jumps": 39,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 14350
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4468,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 23000
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6541,
+          "hp": 10,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 40500
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261227,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 22517,
+      "hp": 9,
+      "cap": 10,
+      "deaths": 13,
+      "score": 36650,
+      "crystals": 94,
+      "flips": 70,
+      "jumps": 62,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1544,
+          "hp": 6,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2060
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 4328,
+          "hp": 5,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 5760
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 12580
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5653,
+          "hp": 8,
+          "crystals": 22,
+          "beacons": 4,
+          "score": 20540
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7644,
+          "hp": 9,
+          "crystals": 37,
+          "beacons": 6,
+          "score": 36650
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261228,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 23721,
+      "hp": 7,
+      "cap": 10,
+      "deaths": 16,
+      "score": 35310,
+      "crystals": 92,
+      "flips": 81,
+      "jumps": 65,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 2090,
+          "hp": 4,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2100
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3171,
+          "hp": 8,
+          "crystals": 12,
+          "beacons": 3,
+          "score": 5860
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 13260
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 6364,
+          "hp": 6,
+          "crystals": 22,
+          "beacons": 4,
+          "score": 21310
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 8748,
+          "hp": 7,
+          "crystals": 34,
+          "beacons": 6,
+          "score": 35310
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261229,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 19233,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 5,
+      "score": 37010,
+      "crystals": 89,
+      "flips": 63,
+      "jumps": 45,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 4,
+          "beacons": 1,
+          "score": 1960
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 11,
+          "beacons": 3,
+          "score": 5950
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 13050
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4625,
+          "hp": 10,
+          "crystals": 22,
+          "beacons": 4,
+          "score": 21130
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7230,
+          "hp": 10,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 37010
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261230,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 19045,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 3,
+      "score": 39380,
+      "crystals": 96,
+      "flips": 64,
+      "jumps": 44,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3171,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6230
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 13630
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 22830
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7092,
+          "hp": 10,
+          "crystals": 36,
+          "beacons": 6,
+          "score": 39380
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261231,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 21501,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 9,
+      "score": 36640,
+      "crystals": 92,
+      "flips": 69,
+      "jumps": 49,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6750
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 5626,
+          "hp": 3,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 13260
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4753,
+          "hp": 9,
+          "crystals": 21,
+          "beacons": 4,
+          "score": 20970
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7092,
+          "hp": 10,
+          "crystals": 34,
+          "beacons": 6,
+          "score": 36640
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261232,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 23074,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 12,
+      "score": 35300,
+      "crystals": 92,
+      "flips": 75,
+      "jumps": 59,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 4,
+          "beacons": 1,
+          "score": 1960
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 4755,
+          "hp": 6,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 5600
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 16,
+          "beacons": 3,
+          "score": 12120
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5365,
+          "hp": 9,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 20620
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 8335,
+          "hp": 10,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 35300
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261233,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 19202,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 3,
+      "score": 37950,
+      "crystals": 93,
+      "flips": 66,
+      "jumps": 43,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2100
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6550
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3746,
+          "hp": 8,
+          "crystals": 16,
+          "beacons": 3,
+          "score": 12800
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4748,
+          "hp": 9,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 21850
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6678,
+          "hp": 10,
+          "crystals": 36,
+          "beacons": 6,
+          "score": 37950
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261234,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 22593,
+      "hp": 9,
+      "cap": 10,
+      "deaths": 9,
+      "score": 36680,
+      "crystals": 94,
+      "flips": 75,
+      "jumps": 54,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3171,
+          "hp": 8,
+          "crystals": 12,
+          "beacons": 3,
+          "score": 6030
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 5451,
+          "hp": 7,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 11820
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5044,
+          "hp": 8,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 20580
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7656,
+          "hp": 9,
+          "crystals": 36,
+          "beacons": 6,
+          "score": 36680
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261235,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 20303,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 7,
+      "score": 36550,
+      "crystals": 94,
+      "flips": 67,
+      "jumps": 47,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2100
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 6750
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4408,
+          "hp": 8,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 12900
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4910,
+          "hp": 9,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 21160
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6955,
+          "hp": 10,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 36550
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261236,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 21005,
+      "hp": 9,
+      "cap": 10,
+      "deaths": 8,
+      "score": 35250,
+      "crystals": 89,
+      "flips": 70,
+      "jumps": 48,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2100
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3171,
+          "hp": 8,
+          "crystals": 12,
+          "beacons": 3,
+          "score": 5860
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4756,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 12070
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 22,
+          "beacons": 4,
+          "score": 20940
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7644,
+          "hp": 9,
+          "crystals": 32,
+          "beacons": 6,
+          "score": 35250
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261237,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 20805,
+      "hp": 9,
+      "cap": 10,
+      "deaths": 5,
+      "score": 37900,
+      "crystals": 93,
+      "flips": 73,
+      "jumps": 45,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1544,
+          "hp": 6,
+          "crystals": 4,
+          "beacons": 1,
+          "score": 1930
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6250
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4408,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 12700
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 21900
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7931,
+          "hp": 9,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 37900
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261238,
+      "delay": 12,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 21222,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 9,
+      "score": 37180,
+      "crystals": 94,
+      "flips": 68,
+      "jumps": 49,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1544,
+          "hp": 6,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2060
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6450
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4268,
+          "hp": 8,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 13300
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5834,
+          "hp": 8,
+          "crystals": 23,
+          "beacons": 4,
+          "score": 21480
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6817,
+          "hp": 10,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 37180
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261227,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 28872,
+      "hp": 8,
+      "cap": 10,
+      "deaths": 24,
+      "score": 33450,
+      "crystals": 90,
+      "flips": 98,
+      "jumps": 85,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1817,
+          "hp": 5,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2010
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 4158,
+          "hp": 7,
+          "crystals": 12,
+          "beacons": 3,
+          "score": 5450
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4215,
+          "hp": 7,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 12460
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 8416,
+          "hp": 2,
+          "crystals": 21,
+          "beacons": 4,
+          "score": 19560
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 10266,
+          "hp": 8,
+          "crystals": 34,
+          "beacons": 6,
+          "score": 33450
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261228,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 21306,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 11,
+      "score": 35460,
+      "crystals": 87,
+      "flips": 71,
+      "jumps": 51,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 2636,
+          "hp": 2,
+          "crystals": 4,
+          "beacons": 1,
+          "score": 1730
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 6050
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 16,
+          "beacons": 3,
+          "score": 12850
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4780,
+          "hp": 10,
+          "crystals": 20,
+          "beacons": 4,
+          "score": 20600
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7783,
+          "hp": 10,
+          "crystals": 34,
+          "beacons": 6,
+          "score": 35460
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261229,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 26246,
+      "hp": 4,
+      "cap": 10,
+      "deaths": 18,
+      "score": 34270,
+      "crystals": 89,
+      "flips": 85,
+      "jumps": 70,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 3,
+          "beacons": 1,
+          "score": 1830
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 11,
+          "beacons": 3,
+          "score": 5750
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 5784,
+          "hp": 5,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 12800
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5338,
+          "hp": 8,
+          "crystals": 21,
+          "beacons": 4,
+          "score": 20230
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 11094,
+          "hp": 4,
+          "crystals": 36,
+          "beacons": 6,
+          "score": 34270
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261230,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 25097,
+      "hp": 6,
+      "cap": 10,
+      "deaths": 16,
+      "score": 33590,
+      "crystals": 89,
+      "flips": 79,
+      "jumps": 68,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3719,
+          "hp": 8,
+          "crystals": 12,
+          "beacons": 3,
+          "score": 5870
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 5451,
+          "hp": 7,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 11660
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5482,
+          "hp": 8,
+          "crystals": 19,
+          "beacons": 4,
+          "score": 18810
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 9174,
+          "hp": 6,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 33590
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261231,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 26962,
+      "hp": 9,
+      "cap": 10,
+      "deaths": 20,
+      "score": 33400,
+      "crystals": 88,
+      "flips": 89,
+      "jumps": 74,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2922,
+          "hp": 8,
+          "crystals": 11,
+          "beacons": 3,
+          "score": 5900
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 5958,
+          "hp": 6,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 11630
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 8881,
+          "hp": 1,
+          "crystals": 19,
+          "beacons": 4,
+          "score": 18130
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7930,
+          "hp": 9,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 33400
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261232,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 23656,
+      "hp": 9,
+      "cap": 10,
+      "deaths": 15,
+      "score": 32070,
+      "crystals": 83,
+      "flips": 73,
+      "jumps": 62,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 3,
+          "beacons": 1,
+          "score": 1830
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 5079,
+          "hp": 4,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 5350
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4967,
+          "hp": 6,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 11070
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5385,
+          "hp": 9,
+          "crystals": 20,
+          "beacons": 4,
+          "score": 17930
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 6954,
+          "hp": 9,
+          "crystals": 32,
+          "beacons": 6,
+          "score": 32070
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261233,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 20719,
+      "hp": 8,
+      "cap": 10,
+      "deaths": 7,
+      "score": 36250,
+      "crystals": 89,
+      "flips": 69,
+      "jumps": 50,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2100
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2759,
+          "hp": 8,
+          "crystals": 11,
+          "beacons": 3,
+          "score": 6150
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3746,
+          "hp": 8,
+          "crystals": 16,
+          "beacons": 3,
+          "score": 12400
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4748,
+          "hp": 9,
+          "crystals": 22,
+          "beacons": 4,
+          "score": 21150
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 8195,
+          "hp": 8,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 36250
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261234,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 24888,
+      "hp": 6,
+      "cap": 10,
+      "deaths": 17,
+      "score": 33400,
+      "crystals": 89,
+      "flips": 80,
+      "jumps": 63,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1271,
+          "hp": 6,
+          "crystals": 6,
+          "beacons": 1,
+          "score": 2250
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3171,
+          "hp": 8,
+          "crystals": 10,
+          "beacons": 3,
+          "score": 5660
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 5104,
+          "hp": 7,
+          "crystals": 18,
+          "beacons": 3,
+          "score": 11790
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5352,
+          "hp": 8,
+          "crystals": 20,
+          "beacons": 4,
+          "score": 19220
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 9990,
+          "hp": 6,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 33400
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261235,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 21239,
+      "hp": 9,
+      "cap": 10,
+      "deaths": 8,
+      "score": 36080,
+      "crystals": 90,
+      "flips": 71,
+      "jumps": 49,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1817,
+          "hp": 5,
+          "crystals": 5,
+          "beacons": 1,
+          "score": 2010
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3334,
+          "hp": 8,
+          "crystals": 14,
+          "beacons": 3,
+          "score": 5800
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4268,
+          "hp": 8,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 12280
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4163,
+          "hp": 10,
+          "crystals": 21,
+          "beacons": 4,
+          "score": 20880
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 7657,
+          "hp": 9,
+          "crystals": 33,
+          "beacons": 6,
+          "score": 36080
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261236,
+      "delay": 16,
+      "phase": "lose",
+      "stage": 2,
+      "ticks": 5783,
+      "hp": 0,
+      "cap": 8,
+      "deaths": 12,
+      "score": 3310,
+      "crystals": 13,
+      "flips": 13,
+      "jumps": 20,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 2090,
+          "hp": 4,
+          "crystals": 4,
+          "beacons": 1,
+          "score": 1830
+        },
+        {
+          "stage": 2,
+          "phase": "lose",
+          "end": 9776,
+          "ticks": 3693,
+          "hp": 0,
+          "crystals": 9,
+          "beacons": 2,
+          "score": 3310
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261237,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 24851,
+      "hp": 6,
+      "cap": 10,
+      "deaths": 15,
+      "score": 33640,
+      "crystals": 88,
+      "flips": 81,
+      "jumps": 63,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1544,
+          "hp": 6,
+          "crystals": 4,
+          "beacons": 1,
+          "score": 1930
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 3171,
+          "hp": 8,
+          "crystals": 12,
+          "beacons": 3,
+          "score": 5650
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 4392,
+          "hp": 7,
+          "crystals": 17,
+          "beacons": 3,
+          "score": 12110
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 5053,
+          "hp": 9,
+          "crystals": 20,
+          "beacons": 4,
+          "score": 19360
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 10691,
+          "hp": 6,
+          "crystals": 35,
+          "beacons": 6,
+          "score": 33640
+        }
+      ]
+    },
+    {
+      "policy": "late",
+      "seed": 20261238,
+      "delay": 16,
+      "phase": "win",
+      "stage": 5,
+      "ticks": 21032,
+      "hp": 10,
+      "cap": 10,
+      "deaths": 10,
+      "score": 35180,
+      "crystals": 87,
+      "flips": 70,
+      "jumps": 53,
+      "stages": [
+        {
+          "stage": 1,
+          "phase": "dock",
+          "end": 4567,
+          "ticks": 1544,
+          "hp": 6,
+          "crystals": 4,
+          "beacons": 1,
+          "score": 1930
+        },
+        {
+          "stage": 2,
+          "phase": "dock",
+          "end": 9776,
+          "ticks": 2922,
+          "hp": 8,
+          "crystals": 13,
+          "beacons": 3,
+          "score": 5800
+        },
+        {
+          "stage": 3,
+          "phase": "dock",
+          "end": 11426,
+          "ticks": 3348,
+          "hp": 8,
+          "crystals": 15,
+          "beacons": 3,
+          "score": 12200
+        },
+        {
+          "stage": 4,
+          "phase": "dock",
+          "end": 14690,
+          "ticks": 4469,
+          "hp": 10,
+          "crystals": 21,
+          "beacons": 4,
+          "score": 20250
+        },
+        {
+          "stage": 5,
+          "phase": "win",
+          "end": 21803,
+          "ticks": 8749,
+          "hp": 10,
+          "crystals": 34,
+          "beacons": 6,
+          "score": 35180
+        }
+      ]
+    }
+  ]
+}

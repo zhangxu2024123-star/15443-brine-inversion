@@ -1,0 +1,27 @@
+ok Title ignores movement and held Enter
+ok Entry, first grounded collision and horizontal acceleration
+ok Horizontal cap, braking and left wall
+ok Opposed inputs cancel
+ok Jump integrates one step of gravity, no midair repeat
+ok Jump buffered four frames before landing launches next step
+ok Coyote jumps succeed just beyond rail, expire at fifth unsupported step
+ok Toggle sets direction, consumes charge, clears grace and starts lockout
+ok Ceiling recharges boots, inverted jump accelerates toward roof
+ok Pause freezes local clock, position and cooldown
+ok Salt crystal requires both axes inside strict pickup window
+ok Two consecutive crystals score 100 then 110
+ok Missed flip causes pressure loss, spawn and full charge
+ok Inverted spike kills unjumping route and breaks streak
+ok Beacon heals one, awards 200 once and holds after falling
+ok First exit needs ground contact and final polarity
+ok Manual route independent of bot reaches lock with all six crystals
+ok Hull and multiplier choices are exclusive and reset stage spawn
+ok Mine patrol varies, direct impact costs one HP
+ok Gate opens at phase zero and closes at phase 94
+ok Suspension captures at y=360 and allows second airborne inversion
+ok All five layouts have ordered events, safe beacon rails and valid exits
+ok Five-stage no-hit win, all crystals, beacons, shots, reset
+ok Right-only loses six lives, R clears state and Enter starts again
+{"passed":24,"total":24}
+
+exit_code=0

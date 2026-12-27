@@ -1,0 +1,353 @@
+{
+  "checks": [
+    {
+      "test": "Main scene opens at title",
+      "ok": true
+    },
+    {
+      "test": "WebGL canvas native 1280x720",
+      "ok": true
+    },
+    {
+      "test": "Live Enter received in Cocos update",
+      "ok": true
+    },
+    {
+      "test": "Direction input changes x",
+      "ok": true
+    },
+    {
+      "test": "Vertical action changes height",
+      "ok": true
+    },
+    {
+      "test": "No defense / unsafe movement loses",
+      "ok": true
+    },
+    {
+      "test": "Keyboard R resets defeat",
+      "ok": true
+    },
+    {
+      "test": "Keyboard replay has sustained interaction",
+      "ok": true
+    },
+    {
+      "test": "Automatic input route wins",
+      "ok": true
+    },
+    {
+      "test": "Scoring is positive",
+      "ok": true
+    },
+    {
+      "test": "All five stages and 5 min simulated play",
+      "ok": true
+    },
+    {
+      "test": "Keyboard R resets victory",
+      "ok": true
+    },
+    {
+      "test": "Distinct nonempty screenshot set",
+      "ok": true
+    },
+    {
+      "test": "No browser errors",
+      "ok": true
+    }
+  ],
+  "screens": [
+    {
+      "file": "01_title.png",
+      "state": {
+        "phase": "title",
+        "shot": "title",
+        "stage": 1,
+        "level": 1,
+        "x": 130,
+        "y": 522,
+        "end": 4567,
+        "hp": 6,
+        "maxHp": 6,
+        "score": 0,
+        "gems": 0,
+        "checkpoint": 0,
+        "ticks": 0,
+        "gravity": 1,
+        "grounded": true,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 0,
+        "jumps": 0,
+        "deaths": 0,
+        "renderCount": 1,
+        "stepCount": 0
+      },
+      "sha256": "6b89eff71ec4c5eef63b2444ef52e96dc48af1f88f16ae9cf47e06f3b17d5d5c"
+    },
+    {
+      "file": "02_lose.png",
+      "state": {
+        "phase": "lose",
+        "shot": "lose",
+        "stage": 1,
+        "level": 1,
+        "x": 600,
+        "y": 641,
+        "end": 4567,
+        "hp": 0,
+        "maxHp": 6,
+        "score": 0,
+        "gems": 0,
+        "checkpoint": 0,
+        "ticks": 829,
+        "gravity": 1,
+        "grounded": false,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 0,
+        "jumps": 1,
+        "deaths": 6,
+        "renderCount": 6,
+        "stepCount": 830
+      },
+      "sha256": "96c8184e04b5e9f0abe5a4413936cd7cf682207ab00b02c9e1a8286b483bbb45"
+    },
+    {
+      "file": "03_descent.png",
+      "state": {
+        "phase": "play",
+        "shot": "descent",
+        "stage": 1,
+        "level": 1,
+        "x": 222,
+        "y": 522,
+        "end": 4567,
+        "hp": 6,
+        "maxHp": 6,
+        "score": 0,
+        "gems": 0,
+        "checkpoint": 0,
+        "ticks": 29,
+        "gravity": 1,
+        "grounded": true,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 0,
+        "jumps": 0,
+        "deaths": 0,
+        "renderCount": 9,
+        "stepCount": 862
+      },
+      "sha256": "c3e802359478f4e8893304a6f321091822d36ebba55a152abbea21b3850b0047"
+    },
+    {
+      "file": "04_gravity.png",
+      "state": {
+        "phase": "play",
+        "shot": "gravity",
+        "stage": 1,
+        "level": 1,
+        "x": 509,
+        "y": 440,
+        "end": 4567,
+        "hp": 6,
+        "maxHp": 6,
+        "score": 0,
+        "gems": 0,
+        "checkpoint": 0,
+        "ticks": 111,
+        "gravity": -1,
+        "grounded": false,
+        "hover": false,
+        "charge": false,
+        "cooldown": 4,
+        "flips": 1,
+        "jumps": 0,
+        "deaths": 0,
+        "renderCount": 11,
+        "stepCount": 944
+      },
+      "sha256": "0dd40593813b752f3e176d4b584f9f6070bcfefcfaa63c7d2cda2644c1e039d4"
+    },
+    {
+      "file": "05_upgrade.png",
+      "state": {
+        "phase": "dock",
+        "shot": "upgrade",
+        "stage": 1,
+        "level": 1,
+        "x": 4569,
+        "y": 498,
+        "end": 4567,
+        "hp": 6,
+        "maxHp": 6,
+        "score": 2250,
+        "gems": 6,
+        "checkpoint": 1,
+        "ticks": 1271,
+        "gravity": 1,
+        "grounded": true,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 4,
+        "jumps": 2,
+        "deaths": 0,
+        "renderCount": 13,
+        "stepCount": 2104
+      },
+      "sha256": "bf48aacad1d875e2dac362373a610937fdf07733e595578cb5b93720f73dc8fd"
+    },
+    {
+      "file": "06_inverted.png",
+      "state": {
+        "phase": "play",
+        "shot": "inverted",
+        "stage": 2,
+        "level": 2,
+        "x": 1202,
+        "y": 174,
+        "end": 9776,
+        "hp": 8,
+        "maxHp": 8,
+        "score": 2580,
+        "gems": 8,
+        "checkpoint": 0,
+        "ticks": 1580,
+        "gravity": -1,
+        "grounded": true,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 5,
+        "jumps": 3,
+        "deaths": 0,
+        "renderCount": 15,
+        "stepCount": 2474
+      },
+      "sha256": "248cf70d7725ebbfa9aaf60a11f4ed3763423da7b03317d937509c848a5ba134"
+    },
+    {
+      "file": "07_pulse.png",
+      "state": {
+        "phase": "play",
+        "shot": "pulse",
+        "stage": 3,
+        "level": 3,
+        "x": 212,
+        "y": 522,
+        "end": 11426,
+        "hp": 8,
+        "maxHp": 8,
+        "score": 6950,
+        "gems": 20,
+        "checkpoint": 0,
+        "ticks": 4056,
+        "gravity": 1,
+        "grounded": true,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 11,
+        "jumps": 9,
+        "deaths": 0,
+        "renderCount": 19,
+        "stepCount": 5011
+      },
+      "sha256": "66430652cd68694ae0c2db0bca70e2e294148f6d43c9290aeeeab2754c6a0cbc"
+    },
+    {
+      "file": "08_suspension.png",
+      "state": {
+        "phase": "play",
+        "shot": "suspension",
+        "stage": 4,
+        "level": 4,
+        "x": 467,
+        "y": 360,
+        "end": 14690,
+        "hp": 10,
+        "maxHp": 10,
+        "score": 14350,
+        "gems": 38,
+        "checkpoint": 0,
+        "ticks": 7477,
+        "gravity": -1,
+        "grounded": false,
+        "hover": true,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 18,
+        "jumps": 17,
+        "deaths": 0,
+        "renderCount": 24,
+        "stepCount": 8493
+      },
+      "sha256": "3dd9e4c6a9a0e4d9d1bf394431e91cf8fa70f75c60b06614f1ad1b1477ae1819"
+    },
+    {
+      "file": "09_reactor.png",
+      "state": {
+        "phase": "play",
+        "shot": "reactor",
+        "stage": 5,
+        "level": 5,
+        "x": 1493,
+        "y": 198,
+        "end": 21803,
+        "hp": 10,
+        "maxHp": 10,
+        "score": 24350,
+        "gems": 63,
+        "checkpoint": 0,
+        "ticks": 11933,
+        "gravity": -1,
+        "grounded": true,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 40,
+        "jumps": 25,
+        "deaths": 0,
+        "renderCount": 31,
+        "stepCount": 13010
+      },
+      "sha256": "0067fe3cce66e46ae00a4f3874978480cc7c3cbb808c8a1903a1e3be18ab044c"
+    },
+    {
+      "file": "10_win.png",
+      "state": {
+        "phase": "win",
+        "shot": "win",
+        "stage": 5,
+        "level": 5,
+        "x": 21805,
+        "y": 498,
+        "end": 21803,
+        "hp": 10,
+        "maxHp": 10,
+        "score": 41050,
+        "gems": 98,
+        "checkpoint": 6,
+        "ticks": 18082,
+        "gravity": 1,
+        "grounded": true,
+        "hover": false,
+        "charge": true,
+        "cooldown": 0,
+        "flips": 63,
+        "jumps": 38,
+        "deaths": 0,
+        "renderCount": 39,
+        "stepCount": 19159
+      },
+      "sha256": "2ed60e6415d09ad8695ab2c776ad59297645145927a74fc8238d3bbdbc92919f"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,8 @@
+timeEnd LoadScene db://assets/Main.scene: 5.981201171875 ms
+log Workshop ready
+PASS starter open normal WebGL page (1280, 720)
+timeEnd LoadScene db://assets/Main.scene: 5.962890625 ms
+PASS reference open normal WebGL page (1280, 720)
+PASS reference enter normal WebGL page (1280, 720)
+
+exit_code=0
